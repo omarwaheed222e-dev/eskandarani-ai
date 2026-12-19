@@ -1,4 +1,4 @@
-name: Build Eskandarani APK
+name: eskandarani_ai
 
 on:
   workflow_dispatch:
